@@ -1,5 +1,7 @@
 # Zero to Code Systems Lab
 
+**Author:** **NAHIAN AKHTAR** · Senior AI Systems & QA Automation Engineer (New York, NY) · [nahianakhtar.github.io](https://nahianakhtar.github.io/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 [![CI & Windows x64 Build](https://github.com/nahianakhtar/zero-to-code-systems-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nahianakhtar/zero-to-code-systems-lab/actions/workflows/ci.yml)
 [![Offline Architecture](https://img.shields.io/badge/Network%20Calls-0%20(Air--Gapped%20CSP)-0284c7.svg)](index.html)
